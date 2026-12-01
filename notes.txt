@@ -1,6 +1,2 @@
-<<<<<<< HEAD
-LINE ONE from main
-=======
-LINE ONE from feature a
->>>>>>> feature/a
+LINE ONE from main and feature a
 line two
