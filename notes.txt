@@ -1,2 +1,2 @@
-line one
+LINE ONE from feature a
 line two
