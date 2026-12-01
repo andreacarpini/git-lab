@@ -1,2 +1,2 @@
-line one
+LINE ONE from main
 line two
